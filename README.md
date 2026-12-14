@@ -1,6 +1,7 @@
 # Patrick Mederitsch
 
 AI Researcher | Machine Learning & Robotics
+[LinkedIn](https://www.linkedin.com/in/patrick-mederitsch-8b50b4250/) · [Google Scholar](https://scholar.google.com/citations?user=WKJcOgcAAAAJ&hl=en) · [X](https://x.com/mederitsch)
 
 I am an AI researcher with a background in artificial intelligence, mechatronics and robotics, currently working at TU Wien.
 
