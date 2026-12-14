@@ -2,9 +2,13 @@
 
 AI Researcher | Machine Learning & Robotics
 
-I am a researcher with a background in artificial intelligence, mechatronics and robotics, currently working at TU Wien.
+I am an AI researcher with a background in artificial intelligence, mechatronics and robotics, currently working at TU Wien.
 
-I am fascinated by how intelligent systems learn, adapt and acquire new capabilities through experience. My long-term research interest is understanding the principles that enable artificial systems to develop general intelligence.
+I am fascinated by the emergence of intelligence and how experience shapes the capabilities of learning systems. The fundamental question driving my research interests is:
+
+What experiences must an artificial learning system undergo to develop general intelligence and an understanding of human values?
+
+I explore this question through computational experiments and the development of learning systems, with a particular interest in foundation models, reinforcement learning, embodied intelligence and continual learning.
 
 ### Research Interests
 
